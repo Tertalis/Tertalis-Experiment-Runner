@@ -71,15 +71,16 @@ Other reusable Tertalis source is present in the same checkout.
 
 ## Coordination and compatibility
 
-This repository **participates in the shared Tertalis development
-coordination system**. It does not maintain an independent authoritative
-AI inbox. Until the planned cross-repository coordination backend has
-been verified and adopted, the canonical file-based `ai-workflow`
-coordination ref remains `actant-integration` in
-[EnterTheNameHere/Turnix](https://github.com/EnterTheNameHere/Turnix/tree/actant-integration).
-Local copies in this repository are historical snapshots and must not
-become separate active inboxes. Always consult the canonical index and
-protocol before acquiring ownership or making coordinated changes.
+This repository participates in the shared Tertalis development coordination
+system. The sole canonical protocol, inbox and workstream state reside in
+[Tertalis/AI-Workflow@integration](https://github.com/Tertalis/AI-Workflow/tree/integration/ai-workflow).
+Local `ai-workflow/` files are routing stubs, not operational records.
+Consult the canonical index and protocol before claiming ownership or
+making coordinated changes.
+
+The clone command above checks out the default `main` snapshot. For ordinary
+authorized development, clone with `--branch integration` instead.
+Modification of `main` requires explicit user authorization.
 
 Application and platform revisions must be integrated and verified
 explicitly; a newer Tertalis version is not automatically accepted.
