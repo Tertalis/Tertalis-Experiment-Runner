@@ -1,5 +1,16 @@
 # AI agent entry point — Tertalis Experiment Runner
 
+## Current development routing (independent of this source revision)
+
+`main` is the world-facing snapshot, not the default development branch.
+Use `integration` for ordinary authorized development. Do not implement on
+`main` merely because it is the GitHub default branch.
+The sole shared coordination authority is [Tertalis/AI-Workflow@integration](https://github.com/Tertalis/AI-Workflow/tree/integration/ai-workflow).
+Read its current index and protocol explicitly before acting; obey its current
+cutover status. Local historical coordination records and old freeze/routing
+instructions are not operational authority. The remaining setup and source
+instructions below describe this checkout, not the latest development revision.
+
 This is an application repository with a complete imported Tertalis platform
 snapshot. Human and AI contributors use the **same** setup scripts.
 Do not infer that application source or local coordination snapshots own the
@@ -12,7 +23,7 @@ Tertalis platform or cross-repository coordination authority.
    [the application README](first-party/applications/experimentRunner/README.md)
    for real prerequisites, models, application configuration and launch steps.
 3. Read the **canonical** coordination index and protocol on
-   [EnterTheNameHere/Turnix `actant-integration`](https://github.com/EnterTheNameHere/Turnix/tree/actant-integration/ai-workflow).
+   [Tertalis/AI-Workflow `integration`](https://github.com/Tertalis/AI-Workflow/tree/integration/ai-workflow).
    The `ai-workflow/` copies in this checkout are inherited snapshots, **not**
    independent current inboxes. Never publish coordinated messages or claims
    here as if those copies were authoritative.
