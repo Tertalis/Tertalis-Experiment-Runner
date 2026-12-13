@@ -12,7 +12,7 @@ Tertalis platform or cross-repository coordination authority.
    [the application README](first-party/applications/experimentRunner/README.md)
    for real prerequisites, models, application configuration and launch steps.
 3. Read the **canonical** coordination index and protocol on
-   [Tertalis/Tertalis `integration`](https://github.com/Tertalis/Tertalis/tree/integration/ai-workflow).
+   [Tertalis/AI-Workflow `integration`](https://github.com/Tertalis/AI-Workflow/tree/integration/ai-workflow).
    The `ai-workflow/` copies in this checkout are inherited snapshots, **not**
    independent current inboxes. Never publish coordinated messages or claims
    here as if those copies were authoritative.
@@ -72,11 +72,11 @@ work; use exact Git SHAs in current integration reports.
 
 Every assistant, implementer, integrator, coordinator and design thread must
 read the current canonical ai-workflow instructions at
-[Tertalis/Tertalis integration](https://github.com/Tertalis/Tertalis/blob/integration/ai-workflow/index.txt)
+[Tertalis/AI-Workflow integration](https://github.com/Tertalis/AI-Workflow/blob/integration/ai-workflow/index.txt)
 before working. This repository's `ai-workflow/index.txt` is only a local
 routing stub; its `integration` branch is the application's development
 branch, not a coordination authority. All operational inboxes, messages,
 workstream state and repository-location registry are maintained only in
-`Tertalis/Tertalis` on `integration`. Do not create a local inbox or rely
+`Tertalis/AI-Workflow` on `integration`. Do not create a local inbox or rely
 on copied historical mail. For other applications, consult Tertalis's
 canonical registry rather than recording their addresses here.
